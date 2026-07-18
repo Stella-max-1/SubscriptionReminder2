@@ -1,0 +1,8 @@
+GitHub upload instructions
+
+The hidden folder .github contains the APK build workflow.
+On macOS, press Command + Shift + . in Finder to show hidden files before dragging the project into GitHub.
+
+If .github still does not upload, create this path in GitHub manually:
+.github/workflows/build-apk.yml
+Then copy the contents from the included workflow file.
